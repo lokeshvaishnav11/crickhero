@@ -667,14 +667,14 @@ def placebet(betObj, userInfo):
                         jsonObj
                 )
 
-                if profit_limit_check:
-                        return json.dumps(
-                            error(
-                                {},
-                                profit_limit_check["notification"]
-                            ),
-                            cls=JSONEncoderWithObjectId
-                )
+                # if profit_limit_check:
+                #         return json.dumps(
+                #             error(
+                #                 {},
+                #                 profit_limit_check["notification"]
+                #             ),
+                #             cls=JSONEncoderWithObjectId
+                # )
                 exposer = getexposerfunction(userInfo, False, jsonObj)
                 print("exposer")
                 print(exposer)
