@@ -262,10 +262,10 @@ def check_bookmaker_profit_limit(userInfo, matchInfo, current_bet):
         ]
 
         # This stake-netting rule supports 2 outcomes only
-        if len(runner_ids) != 2 or len(set(runner_ids)) != 2:
-            return failed(
-                "This Bookmaker limit requires exactly 2 runners"
-            )
+        # if len(runner_ids) != 2 or len(set(runner_ids)) != 2:
+        #     return failed(
+        #         "This Bookmaker limit requires exactly 2 runners"
+        #     )
 
         # All pending bets for this market
         old_bets = list(Bet.find({
